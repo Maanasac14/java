@@ -1,0 +1,6 @@
+{
+  "name": "JavaFixer",
+  "description": "Java Swing desktop error solver with MySQL database lookup and AI fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
